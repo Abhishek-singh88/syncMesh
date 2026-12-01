@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SyncMesh — Distributed CRDT Collaboration Engine",
+  title: "SyncMesh-Distributed CRDT Collaboration Engine",
   description:
     "Low-latency real-time collaborative workspaces powered by Yjs CRDTs, Fastify WebSockets, Redis Pub/Sub, and debounced MongoDB snapshots.",
 };
